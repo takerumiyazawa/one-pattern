@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><title>型紙ひとつ</title>
+<meta name="claude:search" content="__DESC__">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>
+/*FONT*/
+:root{--g:#e2b13c;--ink:#1c2430;--line:rgba(28,36,48,.22);--soft:rgba(28,36,48,.10)}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{background:var(--g);color:var(--ink);font:500 15px/1.65 Zen,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;-webkit-tap-highlight-color:transparent;overscroll-behavior:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;touch-action:manipulation}
+#cv:focus{outline:none}button:focus-visible,#map:focus-visible{outline:3px solid var(--ink);outline-offset:-3px}
+#app{display:grid;height:100dvh;min-height:690px;grid-template:"stage side" 1fr "map side" auto / 1fr 372px;max-width:1700px;margin:auto}
+#stage{grid-area:stage;position:relative;min-height:0;min-width:0}
+#cv{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}#cv.drag{cursor:grabbing}
+#side{grid-area:side;padding:20px 26px 8px 0;display:flex;flex-direction:column;min-height:0}
+h1{font-weight:900;font-size:32px;line-height:1.2;letter-spacing:.01em}
+#sec{margin-top:8px;min-height:88px}#sec b{display:block;font-weight:900;font-size:19px}#sec p{font-size:14.5px;line-height:1.6}
+#vo{display:grid;border-top:2px solid var(--ink)}
+.v{display:grid;grid-template-columns:1fr 46px;border-bottom:1px solid var(--line);transition:opacity .35s}
+.v .a{display:grid;grid-template-columns:34px 6.3em 1fr;align-items:center;gap:8px;min-height:44px;text-align:left;padding:0}
+.v canvas{width:34px;height:34px}.v .n{font-weight:900;white-space:nowrap}.v .s{font-size:13px;line-height:1.3}
+.v .m{min-height:44px;display:grid;place-items:center}.v svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.v .off{display:none}.v.mute .on{display:none}.v.mute .off{display:inline}
+.v.idle{opacity:.5}.v.quiet .a{opacity:.35}.v.solo .a{background:var(--ink);color:var(--g)}
+#btn{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+#btn button{min-height:46px;padding:0 15px;border:2px solid var(--ink);font-weight:900;border-radius:3px;flex:1 0 auto}
+#btn button[aria-pressed=true]{background:var(--ink);color:var(--g)}
+#mapw{grid-area:map;padding:4px 22px calc(14px + env(safe-area-inset-bottom));position:relative}
+#map{width:100%;height:112px;display:block;cursor:pointer;touch-action:none}
+#lab{position:relative;height:44px;font-size:13px;font-weight:900}#lab button{position:absolute;top:0;height:44px;min-width:44px;padding:0 0 0 5px;text-align:left;white-space:nowrap;border-left:2px solid var(--ink)}
+dialog{margin:auto;width:min(620px,92vw);max-height:86dvh;overflow:auto;border:0;padding:28px;background:#f3f1ea;color:#1c2430;border-radius:3px;box-shadow:0 18px 60px rgba(0,0,0,.35)}
+dialog::backdrop{background:rgba(20,26,34,.45)}dialog h2{font-weight:900;font-size:22px;margin-bottom:8px}dialog p{margin:0 0 12px}dialog dl{display:grid;grid-template-columns:auto 1fr;gap:4px 18px;margin:0 0 14px}dialog dt{font-weight:900;font-variant-numeric:tabular-nums}
+dialog button{min-height:46px;padding:0 22px;border:2px solid #1c2430;font-weight:900;border-radius:3px}
+#msg{position:absolute;left:0;right:0;bottom:10px;text-align:center;font-weight:900;pointer-events:none}
+@media(max-width:900px){#app{grid-template:"head" auto "stage" auto "map" auto "side" auto / 1fr;min-height:0;height:auto}#side{display:contents}
+ #hd{grid-area:head;padding:14px 18px 0}h1{font-size:25px}#sec{min-height:80px;margin-top:3px}#sec b{font-size:16px}#sec p{font-size:14px;line-height:1.55}
+ #stage{height:min(100vw,62dvh)}#mapw{padding:2px 14px 8px}#map{height:92px}#rest{grid-area:side;padding:0 14px 26px}#btn{margin:0 0 12px}.v .a{grid-template-columns:34px 6.3em 1fr}
+ #lab button{font-size:13px}}
+@media(max-width:900px){#lab .long{display:none}}
+</style></head><body>
+<div id="app">
+ <div id="stage"><canvas id="cv" tabindex="0" role="application" aria-label="回る板。上の針の位置がいま鳴っている音。スペースで再生と停止、左右の矢印で移動"></canvas><div id="msg" aria-live="polite"></div></div>
+ <div id="side"><div id="hd"><h1>型紙ひとつ</h1><div id="sec"><b></b><p></p></div></div>
+  <div id="rest"><div id="btn"><button id="ov" aria-pressed="false">一枚に重ねる</button><button id="mu" aria-pressed="false">消音</button><button id="ab">しらべる</button></div><div id="vo"></div></div></div>
+ <div id="mapw"><div id="lab"></div><canvas id="map" role="slider" tabindex="0" aria-label="曲の中の位置"></canvas></div>
+</div>
+<dialog id="dlg"><h2>音の数えかた</h2><div id="chk"></div><button id="cl">とじる</button></dialog>
+<script>/*ROOM*/</script>
+<script>const DATA=/*DATA*/null;</script>
+<script>/*APP*/</script>
+</body></html>

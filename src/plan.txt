@@ -1,0 +1,124 @@
+# 声部 開始拍 倍率 形(P原形 I反行 R逆行 J反行逆行) 起点(固定音名 or 低-高) 調号(♯+ ♭-)
+# ---- 一 ひとり、そしてカノン
+vc 0 1 P =D3 0
+va 16 1 P =A3 0
+vc 16 1 IRJ D2-B3 0
+vn 32 1 P =D5 0
+va 32 1 IRJ G3-B4 0
+cb 32 2 PI =D2 0
+vn 48 1 P =A4 0
+va 50 1 P D3-B4 0
+vc 32 1 IRJP D2-B3 0
+vc 54 1 PIRJ D2-B3 0
+# ---- 二 鏡
+fl 64 1 P =A5 1
+hp 64 1 I =F3 1
+vn 80 1 P =A4 1
+va 80 1 I =F4 1
+vc 80 2 PIRJ E2-B3 1
+hq 80 .5 PIRJ G3-E6 1
+hq 88 .5 PIRJ G3-E6 1
+fl 96 1 PIRJ D4-E6 2
+va 98 1 PIRJ D3-B4 2
+hq 96 .5 PIRJ G3-E6 2
+hq 104 .5 PIRJ G3-E6 2
+hp 96 1 PIRJ B1-A3 2
+fl 112 1 P =E5 2
+be 112 1 I =C5 2
+cad 127.5 E
+vc 112 1 PIRJ E2-B3 2
+hp 112 1 PIRJ B1-A3 2
+vn 104 1 PIRJ B3-G5 2
+# ---- 三 はやい板
+pr 128 .5 P =E4 1
+mb 129 .5 P B3-B5 1
+pr 136 .5 PIRJ B3-G5 1
+mb 137 .5 PIRJ B3-B5 1
+pl 136 .5 PIRJ E2-G3 1
+pl 144 1 PIRJ D2-G3 0
+pr 144 .5 PIRJ A3-G5 0
+pr 152 .5 PIRJ A3-G5 0
+mb 145 .5 PIRJ A3-C6 0
+mb 153 .5 PIRJ A3-C6 0
+vc 144 1 P D3-B3 0
+pl 160 1 PIRJ C2-G3 -1
+pr 160 .5 PIRJ A3-G5 -1
+pr 168 .5 PIRJ A3-G5 -1
+vn 160 1 P G4-D5 -1
+va 162 1 P C4-G4 -1
+mb 168 .25 PIRJ C4-C6 -1
+mb 172 .25 PIRJ C4-C6 -1
+pl 176 1 PIRJ C2-G3 -2
+pr 176 .5 PIRJ A3-G5 -2
+pr 184 .5 PIRJ A3-G5 -2
+fl 176 1 P F4-C6 -2
+vn 178 1 P C4-G5 -2
+vc 176 1 PIRJ C2-G3 -2
+mb 180 .25 PIRJ C4-C6 -2
+mb 184 .5 PIRJ C4-C6 -2
+cb 192 1 @vc -7 -3
+pl 192 1 @vc 0 -3
+pr 192 .25 PIRJ F4-F6 -3
+pr 196 .25 PIRJ F4-F6 -3
+pr 200 .25 PIRJ F4-F6 -3
+pr 204 .25 PIRJ F4-F6 -3
+vn 194 1 P F4-D5 -3
+fl 194 1 @vn 7 -3
+va 192 1 PIRJ F3-A4 -3
+vc 192 1 PIRJ G2-G3 -3
+mb 192 .5 PIRJ C4-C6 -3
+mb 200 .25 @pr 0 -3
+mb 204 .25 @pr 0 -3
+pr 208 .5 PIRJ A3-G5 -1
+mb 209 .5 PIRJ A3-C6 -1
+pl 208 1 PIRJ C2-G3 -1
+vc 208 1 PIRJ C2-G3 -1
+pr 216 .5 PIRJ A3-G5 0
+cad 223.5 A
+# ---- 四 おそい板
+cb 224 8 P =D2 0
+be 224 2 PIRJ G4-D5 0
+fl 232 1 RJ C5-D6 0
+hp 240 1 PIRJ G2-A4 0
+va 248 1 PIRJ D3-B4 0
+vc 256 2 PIRJ D2-B3 0
+vn 264 1 RJ E4-E6 0
+be 256 2 PIRJ G4-D5 0
+fl 272 1 PIRJ C5-D6 0
+hp 272 1 PIRJ G2-A4 0
+cad 287.5 A
+# ---- 五 塔
+vc 288 4 R =D3 0
+va 288 2 PIRJ D3-A4 0
+va 320 2 PIRJ D3-A4 0
+vn 304 1 PIRJ A4-D6 0
+vn 320 1 PIRJ A4-D6 0
+vn 336 1 P =D5 0
+fl 320 1 PIRJ D5-E6 0
+fl 336 1 @vn 7 0
+hq 304 .5 PIRJ G3-E6 0
+hq 312 .5 PIRJ G3-E6 0
+hq 320 .5 PIRJ G3-E6 0
+hq 328 .5 PIRJ G3-E6 0
+hq 336 .5 PIRJ G3-E6 0
+hq 344 .5 PI G3-E6 0
+be 320 2 @va 7 0
+pl 336 1 I D2-A3 0
+pr 336 .25 PIRJ F4-A5 0
+pr 340 .25 PIRJ F4-A5 0
+pr 344 .25 PIRJ F4-A5 0
+pr 348 .25 PI F4-A5 0
+mb 336 .25 @pr 0 0
+mb 340 .25 @pr 0 0
+mb 344 .25 @pr 7 0
+mb 348 .25 @pr 7 0
+cad 351.5 D
+# ---- 六 かえり
+vc 352 1 P =D3 2
+va 368 1 IRJ D3-A4 2
+vn 368 1 P D5-A5 2
+cb 368 1 PI D2-A2 2
+hp 368 1 PIRJ A2-A4 2
+fl 376 .5 PIRJ A4-D6 2
+cad 383.5 D
+hp 384 1 R =D4 2
